@@ -285,13 +285,58 @@ Main activities:
 * Commercial partnerships.
 * Customer engagement.
 
-<h3>office🗄️</h3>
+<h3>🗄️ Shared Corporate Services</h3>
+The following corporate services are managed centrally by Aurelia Group:
 
+| Department                  | Responsibility                                          |
+|-----------------------------|---------------------------------------------------------|
+| Human Resources (HR)        | Recruitment and employee management                     |
+| Finance                     | Financial management and accounting                     |
+| Legal                       | Legal affairs and regulatory compliance support         |
+| Information Technology (IT) | Technology and infrastructure management                |
+| Cybersecurity               | Information security, risk management and cyber defence |
 
+<h3>🛡️ Cybersecurity Consideraations</h3>
+Each business area processes different types of information and relies on interconnected technological systems.
 
+The centralised cybersecurity department establishes common security requirements across the group, whilst addressing the specific operational risks and regulatory requirements of each business area.
 
+-----------------------------------------
 
+<h2>🏢 05 - Corporate Structure</h2>
+Aurelia Group operates under a hybrid organisational model, combining centralised corporate management with decentralised operational management across its subsidiaries.
 
+This structure allows the group to maintain consistent corporate standards, security requirements and strategic objectives whilst providing each subsidiary with operational autonomy.
+
+<h3>🏗️ Group Structure</h3>
+
+| Entity              | Type              | Responsibility                                 |
+|---------------------|-------------------|------------------------------------------------|
+| Aurelia Group       | Parent Company    | Corporate governance and strategic management  |
+| Aurelia Airways     | Operating Company | Passenger transport, group handling and customer loyalty |
+| Aurelia Cargo       | Subsidiary        | Air cargo and logistics                        |
+| Aurelia Engineering | Subsidiary        | Aircraft maintenance end engineering           |
+| Aurelia Academy     | Subsidiary        | Aviation training and professional development |
+
+<h3>👤 Workforce Distribution</h3>
+Aurelia Group employs 8,500 professionals across its operational, technical and corporate departments.
+
+| Department                     | Employees |
+|--------------------------------|-----------|
+| Cabin Crew                     | 3,200     |
+| Flight Crew (Pilots)           | 1,500     |
+| Ground Operations              | 1,300     |
+| Engineering & Maintenance      | 1,100     |
+| Commercial & Customer Services | 650       |
+| Corporate & Administration     | 400       |
+| Information Technology         | 280       |
+| Cybersecurity                  | 70        |
+| Total                          | 8,500     |
+
+<h3>💼 Corporate Management</h3>
+Aurelia Group is responsible for defining the overall corporate strategy and ensuring organisational alignment across all subsidiaries.
+
+Its main responsibilities include:
 
 
 
