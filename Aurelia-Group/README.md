@@ -147,13 +147,61 @@ Milan Linate primarily supports domestic and short-haul European operations.
 
 <h3>🌍 Destination Network</h3>
 
+| Geographical Region              i| Destinations |
+|----------------------------------|--------------|
+| Europe                           | 55           |
+| Americas                         | 18           |
+| Asia (excluding the Middle East) | 10           |
+| Africa                           | 7            |
+| Middle East                      | 5            |
+| Total                            | 95           |
 
+<h3>✈️ Flight Operations</h3>
+Aurelia Airways operates three main categories of flight:
 
+| Flight category | Description                                             |
+|-----------------|---------------------------------------------------------|
+| Short-haul      | Domestic and regional flights                           |
+| Medium-haul     | Extended European and neighbouring international routes |
+| Long-haul       | Intercontinental flights                                |
 
+<h3>📋 Operational Activities</h3>
 
+Flight operations are supported by several interconnected activities:
+* Flight planning and scheduling.
+* Crew planning and rostering.
+* Passenger check-in and boarding.
+* Aircraft dispatch.
+* Ground handling coordination.
+* Baggage handling and tracking.
+* Weather monitoring.
+* Fuel planning and management.
+* Air traffic control coordination.
+* Operational disruption management.
 
+<h3>💻 Operational Information Systems</h3>
+The airlines relies on specialised information systems to coordinate and support its daily operations.
 
+| System                         | Purpose                                   |
+|--------------------------------|-------------------------------------------|
+| Passenger Service System (PSS) | Passenger reservations and ticketing      |
+| Departure Control System (DCS) | Check-in and boarding                     |
+| Flight Planning System         | Flight routes and operational planning    |
+| Crew Management System         | Crew scheduling and availability          |
+| Baggage Management System      | Baggage tracking and handling             |
+| Operations Control System      | Centralised operational coordination      |
+| Weather Information System     | Meteorological Information and monitoring |
 
+<h3>🛡️ Cybersecurity Considerations</h3>
+The international nature of flight operations requires continuous access to reliable and secure information systems.
+
+Key cybersecurity requirements include:
+* Continuous availability of operational systems.
+* Integrity of flight and operational data.
+* Protection of passenger and crew information.
+* Secure communications between airports and operational centres.
+* Secure integration with third-party service capabilities.
+* Compliance with applicable international and regional requirements.
 
 
 
