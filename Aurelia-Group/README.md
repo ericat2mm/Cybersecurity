@@ -203,6 +203,94 @@ Key cybersecurity requirements include:
 * Secure integration with third-party service capabilities.
 * Compliance with applicable international and regional requirements.
 
+-----------------------------------------
+
+<h2>🏢 04 - Business Operations</h2>
+
+Aurelia Group operates a diversified business model within the aviation industry, combining passenger air transport with specialised aviation services.
+
+Its business activities are organised across six main operational areas, supported by shared corporate services.
+
+<h3>Business Areas</h3>
+
+| Business Area                      | Responsible Entity  |
+|------------------------------------|---------------------|
+| Passenger Air Transport            | Aurelia Airways     |
+| Air Cargo                          | Aurelia Cargo       |
+| Aircraft Maintenance & Engineering | Aurelia Engineering |
+| Aviation Training                  | Aurelia Academy     |
+| Ground Handling                    | Aurelia Airways     |
+| Customer Loyalty                   | Aurelia Airways     |
+
+<h3>✈️ Passenger Air Transport</h3>
+The group's primary business activity, providing domestic and international passenger transport through a premium full-service airline.
+
+Main activities:
+* Passenger reservations and ticketing.
+* Flight operations.
+* Cabin services.
+* Passenger assistance.
+* Customer service.
+
+<h3>📦 Air Cargo</h3>
+Aurelia Cargo manages the transportation of goods across the group's international network.
+
+Main activities:
+* Freight transportation.
+* Cargo tracking and monitoring.
+* Temperature-controlled transportation.
+* Customs documentation.
+* Logistics coordination.
+* Dangerous goods handling.
+
+<h3>🛠️ Aircraft Maintenance & Engineering</h3>
+Aurelia Engineering provides technical and maintenance services to support the group's fleet.
+
+Main activities:
+* Aircraft maintenance and repairs.
+* Technical inspections.
+* Continuing airworthiness management.
+* Maintenance documentation.
+
+<h3>🎓 Aviation Training</h3>
+Aurelia Academy provides professional training and development programmes for aviation personnel.
+
+Main activities:
+* Pilot training.
+* Cabin crew training.
+* Technical training.
+* Aviation safety training.
+* Emergency procedures training.
+* Professional development.
+
+<h3>🧳 Ground Handling</h3>
+Ground handling operations support aircraft, passengers and baggage during airport operations.
+
+Main activities:
+* Passenger check-in and boarding.
+* Baggage handling.
+* Aircraft loading and unloading.
+* Ramp operations.
+* Aircraft turnaround coordination.
+* Passenger assistance.
+
+<h3>⭐️ Customer Loyalty</h3>
+Aurelia Airways manages a customer loyalty programme designed to encourage customer retention and reward frequent travellers.
+
+Main activities:
+* Membership management.
+* Loyalty points management.
+* Travel rewards.
+* Membership benefits.
+* Commercial partnerships.
+* Customer engagement.
+
+<h3>office🗄️</h3>
+
+
+
+
+
 
 
 
