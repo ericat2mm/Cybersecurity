@@ -304,6 +304,7 @@ The centralised cybersecurity department establishes common security requirement
 -----------------------------------------
 
 <h2>🏢 05 - Corporate Structure</h2>
+
 Aurelia Group operates under a hybrid organisational model, combining centralised corporate management with decentralised operational management across its subsidiaries.
 
 This structure allows the group to maintain consistent corporate standards, security requirements and strategic objectives whilst providing each subsidiary with operational autonomy.
@@ -337,15 +338,133 @@ Aurelia Group employs 8,500 professionals across its operational, technical and 
 Aurelia Group is responsible for defining the overall corporate strategy and ensuring organisational alignment across all subsidiaries.
 
 Its main responsibilities include:
+* Corporate strategy and governance.
+* Financial planning and management.
+* Legal and regulatory compliance.
+* Corporate risk management.
+* Human Resources management.
+* Technology and digital transformation.
+* Information security governance.
+* Business continuity management.
 
+<h3>🔄 Organisational Management Model</h3>
 
+| Management Area          | Model         |
+|--------------------------|---------------|
+| Corporate Strategy       | Centralised   |
+| Financial Management     | Centralised   |
+| Human Resources          | Centralised   |
+| Legal & Compliance       | Centralised   |
+| IT Infrastructure        | Hybrid        |
+| Cybersecurity Governance | Hybrid        |
+| Business Operations      | Decentralised |
+| Operational Management   | Decentralised |
 
+<h3>🛡️ Security Responsibilities</h3>
+Information security is a shared responsibility across the entire organisation.
 
+Aurelia Group establishes mandatory security policies, standards and procedures, whilst each subsidiary is responsible for their implementation within its operational environment.
 
+The central cybersecurity department coordinates security activities across the group, supported by Local Security Officers responsible for subsidiary-specific security requirements.
 
+The detailed cybersecurity organisational structure, roles and responsibilities are described in Section 10 - Cybersecurity Governance.
 
+-----------------------------------------
 
+<h2>🏗️ 06 - Infrastructure Model</h2>
 
+| Component                 | Description                  |
+|---------------------------|------------------------------|
+| Infrastructure Model      | Hybrid (On-Premises & Cloud) |
+| Primary Data Centre       | Rome, Italy                  |
+| Disaster Recovery Centre  | Milan, Italy                 |
+| Cloud Service Provider    | Microsoft Azure              |
+| Identity Management       | Hybrid Identity              |
+| Infrastructure Management | Centralised                  |
+| Service Availability      | 24/7                         |
+
+<h3>🗄️ On-Premises Infrastructure</h3>
+The primary data centre in Rome hosts corporate and operational systems, whilst the secondary data centre in Milan supports disaster recovery ad business continuity.
+
+The on-premises infrastructure includes:
+* Physical and virtual servers.
+* Corporate databases.
+* Internal application servers.
+* Active Directory services.
+* Network infrastructure.
+* Backup and recovery infrastructure.
+* Operational information systems.
+
+<h3>☁️ Cloud Infrastructure</h3>
+Aurelia Group uses Microsoft Azure to support its hybrid infrastructure and digital transformation strategy.
+
+Cloud services support the following activities:
+* Application hosting.
+* Cloud storage.
+* Identity and access management.
+* Corporate collaboration.
+* Security monitoring.
+* Backup and disaster recovery.
+* Infrastructure scalability.
+
+<h3>🛠️ Technology Stack</h3>
+
+| Technology              | Purpose                                          |
+|-------------------------|--------------------------------------------------|
+| Microsoft Azure         |	Cloud infrastructure and services                |
+| Microsoft 365	          | Corporate productivity and collaboration         |
+| Microsoft Entra ID	    | Cloud identity and access management             |
+| Active Directory	      | On-premises identity and domain management       |
+| Windows Server	        | Server operating systems                         |
+| Linux	                  | Server operating systems                         |
+| Microsoft SQL Server	  | Database management                              |
+| Microsoft Sentinel	    | Security information and event management (SIEM) |
+| Microsoft Defender XDR	| Extended detection and response                  |
+| Microsoft Intune	      | Endpoint and mobile device management            |
+| Azure Backup	          | Backup and recovery                              |
+
+<h3>🖥️ Endpoint Infrastructure</h3>
+The organisation manages different types of endpoint devices according to employee roles and operational requirements.
+
+| Endpoint Type            | Primary Users                             |
+|--------------------------|-------------------------------------------|
+| Desktop Computers        | Corporate and administrative personnel    |
+| Laptops                  | Corporate, technical and remote employees |
+| Tablets                  | Pilots, cabin crew and ground personnel   |
+| Mobile Devices           | Operational and corporate personnel       |
+| Airport Terminals        | Check-in and boarding personnel           |
+| Engineering Workstations | Maintenance and engineering personnel     |
+
+Endpoint devices are subject to centralised management and security requirements according to their operational purpose.
+
+<h3>🔑 Identity & Access Infrastructure</h3>
+Aurelia Group operates a hybrid identity management environment integrating on-prremises Active Directory with Microsoft Entra ID.
+
+The identity infrastructure supports:
+* Centralised user account management.
+* Single Sign-On (SSO).
+* Multi-Factor Authentication (MFA).
+* Role-Based Access Control (RBAC).
+* Privileged account management.
+* User provisioning and deprovisioning.
+* Conditional access.
+* Authentication and access monitoring.
+
+<h3>💾 Storage, Backup & Recovery</h3>
+The organisation maintains a hybrid data storage and recovery strategy, combining on-premises storage with cloud-based services.
+
+The defined strategy includes:
+* Centralised data storage.
+* Automated backups.
+* Immutable backups.
+* Data replication.
+* Off-site backup storage.
+* Disaster recovery infrastructure.
+* Periodic recovery testing.
+* Failover mechanism for critical systems.
+
+<h3>🛡️ Infrastructure Security Requirements</h3>
+The IT infrastructure is subject to corporate security requirements designed to protect information systems and maintain operational continuity.
 
 
 
