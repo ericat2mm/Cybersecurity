@@ -466,6 +466,20 @@ The defined strategy includes:
 <h3>🛡️ Infrastructure Security Requirements</h3>
 The IT infrastructure is subject to corporate security requirements designed to protect information systems and maintain operational continuity.
 
+These requirements include:
+* Secure system configuration.
+* System hardening.
+* Network segmentation.
+* Vulnerability and patch management.
+* Endpoint protection.
+* Data encryption.
+* Access control.
+* Centralised logging and monitoring.
+* Backup and recovery management.
+* Infrastructure redundancy.
+
+These effectiveness, implementation coverage and compliance of these security requirements will be assessed through subsequent cybersecurity audits and risk assessments.
+
 
 
 
