@@ -77,9 +77,96 @@ The airline connects Italy with major international destinations through a hub-b
 -----------------------------------------
 
 <h2>🏢 02 - Fleet & Aircraft</h2>
+
 Aurelia Airways operates an all-Airbus fleet of 120 aircrafts, supporting short-haul, medium-haul and long-haul operations.
 
 The fleet is structured to support operational flexibility, fuel efficiency, passenger comfort and international connectivity.
+
+<h3>Fleet Composition</h3>
+
+| Aircraft Model     | Quantity | Aircraft Type | Operations            |
+|--------------------|----------|---------------|-----------------------|
+| Airbus A220-300    | 15       | Narrow-body   | Short-haul            |
+| Airbus A320neo     | 40       | Narrow-body   | Short and medium-haul |
+| Airbus A321neo     | 25       | Narrow-body   | Short and medium-haul |
+| Airbus A321XLR     | 10       | Narrow-body   | Medium and long-haul  |
+| Airbus A350-900neo | 20       | Wide-body     | Long-haul             |
+| Airbus A350-900    | 10       | Wide-body     | Long-haul             |
+| Total              | 120      |               |                       |
+
+<h3>📊 Fleet Distribution</h3>
+
+| Aircraft Type  | Quantity | Percentage |
+|----------------|----------|------------|
+| Narrow-body    | 90       | 75%        |
+| Wide-body      | 30       | 25%        |
+| Total          | 120      | 100%       |
+
+<h3>💺 Cabin Classes</h3>
+
+Aurelia Airways offers three cabin classes, depending on the aircraft configuration and route:
+* Economy Class
+* Premium Economy Class
+* Business Class
+
+<h3>🛠️ Fleet Management</h3>
+Fleet management is supported by Aurelia Engineering, the group's specialised aircraft maintenance and engineering subsidiary.
+
+It's main responsibilities include:
+* Aircraft maintenance and technical inspections.
+* Continuing airworthiness management.
+* Aircraft performance monitoring.
+* Maintenance planning and scheduling.
+* Aircraft components and spare parts management.
+* Technical documentation and maintenance records.
+* Compliance with applicable aviation safety requirements.
+
+<h3>🖥️ Technology & Cybersecurity</h3>
+Fleet operations rely on specialised information systems to support aircraft maintenance, operational planning, technical documentation and communications.
+
+The confidentiality, integrity and availability of these systems and their associated data are essential to aviation safety, operational efficiency and business continuity.
+
+-----------------------------------------
+
+<h2>🌐 03 - Destinations & Flight Operations</h2>
+
+Aurelia Airways operates an international network connecting Italy to 95 destinations across 35 countries.
+
+The airline follows a hub-and-spoke model, supporting domestic, regional and intercontinental connectivity through its primary and secondary hubs.
+
+<h3>📍 Operational Hubs</h3>
+
+| Airport                | IATA Code | Location     | Role          |
+|------------------------|-----------|--------------|---------------|
+| Rome Fiumicino Airport | FCO       | Rome, Italy  | Primary Hub   |
+| Milan Linate Airport   | LIN       | Milan, Italy | Secondary Hub |
+
+Rome Fiumicino server as the airline's main operational hub, supporting domestic, European and Intercontinental flights.
+
+Milan Linate primarily supports domestic and short-haul European operations.
+
+<h3>🌍 Destination Network</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
