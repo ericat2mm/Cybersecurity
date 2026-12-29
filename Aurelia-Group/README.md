@@ -490,16 +490,136 @@ The network architecture aims to reduce unauthorised access, limit lateral movem
 
 <h3>🏗️ Network Architecture Model</h3>
 
-| Attribute | Description |
-|-----------|-------------|
-| Network Model | Hybrid & Segmented |
-| Security Architecture | Defence in Depth |
+| Attribute               | Description                |
+|-------------------------|----------------------------|
+| Network Model           | Hybrid & Segmented         |
+| Security Architecture   | Defence in Depth           |
 | Zero Trust Architecture | Implementation in Progress |
-| Network Management      | Centralised |
-| Network Monitoring | Continuous (24/7) |
-| Remote Access | Secure VPN |
-| Cloud Connectivity | Microsoft Azure |
-| Network Segments | 8 |
+| Network Management      | Centralised                |
+| Network Monitoring      | Continuous (24/7)          |
+| Remote Access           | Secure VPN                 |
+| Cloud Connectivity      | Microsoft Azure            |
+| Network Segments        | 8                          |
+
+<h3>🔌 Network Segmentation</h3>
+The corporate network is divided into eight logical segments according to business functions, operational requirements and security sensitivity.
+
+| ID      | Network Segment             | Purpose                                         |
+|---------|-----------------------------|-------------------------------------------------|
+| NET-001 | Corporate Network           | Administrative and corporate activities         |
+| NET-002 | Flight Operations Network   | Flight planning, crew management and operational coordination |
+| NET-003 | Engineering Network         | Aircraft maintenance and technical operations   |
+| NET-004 | Airport Operations Network  | Check-in, boarding, baggage and ground handling |
+| NET-005 | Data Centre Network         | Servers, databases and internal applications    |
+| NET-006 | Cloud Network               | Cloud-based infrastructure and services         |
+| NET-007 | Security Management Network | Security monitoring and administration          |
+| NTE-008 | Guest Network               | Internet access for visitors and guests         |
+
+<h3>🔒 Network Security Controls</h3>
+The organisation maintains a set of network security controls designed to protect its infrastructure against internal and external threats.
+
+| Security Control     | Purpose                                           |
+|----------------------|---------------------------------------------------|
+| Firewalls            | Control incoming and outgoing network traffic     |
+| Network Segmentation | Isolate systems and restrict lateral movement     |
+| IDS                  | Detect suspicious network activity                |
+| IPS                  | Detect and prevent malicious network activity     |
+| VPN                  | Provide encrypted remote access                   |
+| MFA                  | Strengthen user authentication                    |
+| RBAC                 | Restrict access according to organisational roles |
+| NAC                  | Control device access to the network              |
+| EDR                  | Detect and respond to endpoint threats            |
+| Centralised Logging  | Collect network and security events               |
+| Network Monitoring   | Identify abnormal traffic and potential threats   |
+
+<h3>🔐 Zero Trust Architecture</h3>
+Aurelia Group is progressively implementing a Zero Trust security model to strengthen access control and reduce reliance on traditional network perimeter security.
+
+The strategy is based on the following principles:
+* Verify explicitly.
+* Apply least privilege access.
+* Assume breach.
+* Continuously evaluate user and device trust.
+* Restrict unnecessary communication between network segments.
+* Monitor and validate access requests.
+
+The implementation remains in progress across the organisation.
+
+<h3>🛰️ Network Connectivity</h3>
+
+The network infrastructure supports secure communication between:
+* Corporate headquarters
+* Primary and secondary data centres
+* Airport operational environments
+* Subsidiaries
+* Cloud environments
+* Remote employees
+* Authorised third-party service providers
+
+Communication between network segments is subject to access control policies, firewall rules and operational requirements.
+
+<h3>🔍 Network Monitoring & Visibility</h3>
+Network and security events are collected and analysed through centralised monitoring platforms.
+
+| Technology             | Function                                            |
+|------------------------|-----------------------------------------------------|
+| Microsoft Sentinel     | Security event collection, correlation and analysis |
+| Microsoft Defender XDR | Threat detection, investigation and response        |
+| Microsoft Entra ID     | Authentication and identify monitoring              |
+| IDS/IPS                | Network intrusion detection and prevention          |
+| Firewall Logging       | Network traffic and security event logging          |
+
+The Security Operations Centre (SOC) is responsible for continuous security monitoring, threat detection and incident escalation.
+
+<h3>🛡️ Network Security Requirements</h3>
+
+The organisation has established the following network security requirements:
+* Isolation of corporate and operational environments.
+* Protection of critical aviation information systems.
+* Restricted communication between network segments.
+* Encrypted remote access and sensitive communications.
+* Secure third-party connectivity.
+* Continuous network monitoring.
+* Regular firewall rule reviews.
+* Network configuration management.
+* Detection and prevention of unauthorised access.
+* Network availability and operational resilience.
+
+The implementation, configuration and effectiveness of these controls will be evaluated through subsequent security audits and risk assessments.
+
+-----------------------------------------
+
+<h2> 🗃️ 08 - Information Assets & Data Classification</h2>
+
+Aurelia Group manages a wide range of information assets across its corporate, commercial, technical and operational environments.
+
+The organisation recognises information as a critical business asset and establishes security requirements to protect its confidentiality, integrity and availability throughout its lifecycle.
+
+<h3>🗂️ Information Assets</h3>
+
+| ID     | Asset Category   | Description                                                        |
+|--------|------------------|--------------------------------------------------------------------|
+| IA-001 | Passenger Data   | Personal information, reservations, travel documents and loyalty records |
+| IA-002 | Employee Data    | Personal records, employment contracts and payroll information     |
+| IA-003 | Financial Data   | Financial transactions, budgets, accounting and payment information |
+| IA-004 | Operational Data | Flight schedules, crew assignments and operational records         |
+| IA-005 | Engineering Data | Maintenance records, aircraft specifications and technical documentation |
+| IA-006 | Security Data    | Security logs, incident reports, credentials and vulnerability assessments |
+| IA-007 | Supplier Data    | Commercial agreements, supplier records and service contracts      |
+| IA-008 | Training Data    | Training materials, qualifications and employee certifications     |
+| IA-009 | Corporate Data   | Business strategies, internal communications and corporate documentation | 
+
+<h3>🕰️ Data Classification Framework</h3>
+
+Aurelia Group applies a four-level data classification framework based on information sensitivity, business value and the potential impact of unauthorised disclosure.
+
+| Classification | Description | Examples |
+|----------------|-------------|----------|
+|
+
+
+
+
 
 
 
