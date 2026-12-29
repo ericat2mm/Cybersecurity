@@ -480,9 +480,26 @@ These requirements include:
 
 These effectiveness, implementation coverage and compliance of these security requirements will be assessed through subsequent cybersecurity audits and risk assessments.
 
+-----------------------------------------
 
+<h2> 🌐 07 - Network Architecture</h2>
 
+Aurelia Group operates a segmented network architecture designed to support corporate services, aviation operations and communication between its subsidiaries, airports, data centres and cloud environments.
 
+The network architecture aims to reduce unauthorised access, limit lateral movement, protect critical systems and maintain operational continuity.
+
+<h3>🏗️ Network Architecture Model</h3>
+
+| Attribute | Description |
+|-----------|-------------|
+| Network Model | Hybrid & Segmented |
+| Security Architecture | Defence in Depth |
+| Zero Trust Architecture | Implementation in Progress |
+| Network Management      | Centralised |
+| Network Monitoring | Continuous (24/7) |
+| Remote Access | Secure VPN |
+| Cloud Connectivity | Microsoft Azure |
+| Network Segments | 8 |
 
 
 
