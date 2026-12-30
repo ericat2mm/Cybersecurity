@@ -613,12 +613,27 @@ The organisation recognises information as a critical business asset and establi
 
 Aurelia Group applies a four-level data classification framework based on information sensitivity, business value and the potential impact of unauthorised disclosure.
 
-| Classification | Description | Examples |
-|----------------|-------------|----------|
-|
+| Classification | Description                                          | Examples             |
+|----------------|------------------------------------------------------|----------------------|
+| Public         | Information approved for public disclosure           | Flight schedules, press release, marketing materials |
+| Internal       | Information intended for internal organisational use | Internal procedures, general communications |
+| Confidential   | Sensitive information requiring restricted access    | Passenger records, employee records, commercial contracts |
+| Restricted | Highly sensitive information requiring the highest level of protection | Privileged credentials, cryptographic keys, sensitive security configurations |
 
+Information is classified according to its sensitive and associated risks, rather than solely according to its asset category.
 
+<h3>🛡️ Data Protection Requirements</h3>
 
+Security requirements vary according to the classification level of each information asset.
+
+| Security Requirement       | Public   | Internal | Confidential | Restricted |
+|----------------------------|----------|----------|--------------|------------|
+| Access Control             | -------- | Required | Required     | Required   |
+| Encryption at Rest         | -------- | Required | Required     | Required   |
+| Encryption in Transit      | Required | Required | Required     | Required   |
+| Access Logging             | -------- | -------- | Required     | Required   |
+| Data Loss Prevention (DLP) | -------- | -------- | Required     | Required   |
+| Special Access Approval    | -------- | -------- | Required     | Required   |
 
 
 
