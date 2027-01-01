@@ -635,6 +635,189 @@ Security requirements vary according to the classification level of each informa
 | Data Loss Prevention (DLP) | -------- | -------- | Required     | Required   |
 | Special Access Approval    | -------- | -------- | Required     | Required   |
 
+These requirements represent the minimum protection standards established by Aurelia Group. Additional controls may apply according to legal, regulatory and operational requirements.
+
+<h3>🔄 Information Lifecycle Management</h3>
+Information assets are managed throughout their entire lifecycle.
+
+| Stage                  | Description                                                                |
+|------------------------|----------------------------------------------------------------------------|
+| Creation & Collection  | Information is created or collected for legitimate business purposes.      |
+| Classification         | Information is classified according to its sensitivity.                    |
+| Storage                | Information is stored within authorised environments.                      |
+| Processing & Usage     | Information is processed according to authorised business requirements.    |
+| Sharing & Transmission | Information is transferred through approved and secure channels.           |
+| Retention & Archiving  | Information is retained according to business and regulatory requirements. |
+| Disposal & Destruction | Information is securely deleted or destroyed when no longer required.      |
+
+<h3>👤 Information Security Responsibilities</h3>
+
+| Role                          | Responsibility                                                        |
+|-------------------------------|-----------------------------------------------------------------------|
+| Data Owner                    | Determines information classification and access requirements.        |
+| Data Custodian                | Implements technical protection and storage requirements.             |
+| Data User                     | Handles information according to established policies.                |
+| Cybersecurity Department      | Defines and monitors information security requirements.               |
+| Data Protection Officer (DPO) | Advises on and monitors compliance with data protection requirements. |
+
+<h3>🔐 Data Protection Principles</h3>
+Aurelia Group established the following principles for information protection:
+
+* Confidentiality, Integrity and Availability (CIA Triad).
+* Least Privilege.
+* Need-to-know.
+* Data Minimisation.
+* Purpose Limitation.
+* Storage Limitation.
+* Privacy by Design and by Default.
+* Accountability.
+
+<h3>🔍 Information Asset Management</h3>
+The organisation maintains an Information Asset Register to document and manage its information assets.
+
+The register includes:
+* Asset identification.
+* Asset description.
+* Asset owner.
+* Business department.
+* Data classification.
+* Storage location.
+* Authorised access.
+* Retention requirements.
+* Associated security controls.
+* Regulatory requirements.
+
+The completeness, accuracy and effectiveness of the Information Asset Register and data protection controls will be evaluated through subsequent security audits and risk assessments.
+
+-----------------------------------------
+
+<h2> 🤝 09 - Third-Party Suppliers & Partners</h2>
+Aurelia Group relies on a network of external suppliers and business partners to support its corporate, technological and aviation operations.
+
+These relationships introduce operational dependencies and potential cybersecurity risks, particularly where third parties have access to corporate infrastructure, sensitive information or critical business systems.
+
+<h3>🏗️ Supplier & Partners</h3>
+The organisation maintains commercial relationships with technology providers, aircraft manufactures, airport operators and specialised service providers.
+
+<h3>Real-World Suppliers & Partners</h3>
+
+| ID      | Supplier          | Service                                                 |
+|---------|-------------------|---------------------------------------------------------|
+| SUP-001 | Airbus            | Aircraft manufacturing                                  |
+| SUP-002 | Rolls-Royce       | Aircraft engines and technical support                  |
+| SUP-003 | CMF International | Aircraft engines and technical support                  |
+| SUP-004 | Microsoft         | Cloud infrastructure and enterprise technology          |
+| SUP-005 | Amadeus           | Passenger reservations and aviation information systems |
+| SUP-006 | Aeroporti di Roma | Airport infrastructure and services                     |
+| SUP-007 | SEA Milano        | Airport infrastructure and services                     |
+
+
+<h3>Fictional Suppliers & Partners</h3>
+
+| ID      | Supplier                 | Service                                                 |
+|---------|--------------------------|---------------------------------------------------------|
+| SUP-008 | Nexora Technologies      | Software development and maintenance                    |
+| SUP-009 | Veltrix Payments         | Payment processing                                      |
+| SUP-010 | Aeris Fuel Solutions     | Telecommunications and connectivity                     |
+| SUP-011 | Sapori Aviation          | Aircraft fuel supply                                    |
+| SUP-012 | Fortis Security Services | Aviation catering                                       |
+| SUP-013 | Meridian Insurance       | Physical security services                              |
+| SUP-014 | Novaris Consulting       | Aviation insurance                                      |
+| SUP-015 | Altavia Connect          | External consultancy and audiiting                      |
+
+📝 All commercial relationships are simulated. References to real-world organisations do not imply actual partnerships, contractual agreements or security weaknesses.
+
+<h3>📊 Supplier Risk Classification</h3>
+Aurelia Group establishes a four- supplier risk classification framework based on operational dependency, information sensitivity system access and potential business impact.
+
+| Tier   | Classification | Description                                                                     |
+|--------|----------------|---------------------------------------------------------------------------------|
+| Tier 1 | Critical       | Disruption or compromise cloud affect aviation safety or business operations or sensitive informations |
+| Tier 2 | High           | Disruption or compromise could significantly affect business operations or sensitive information |
+| Tier 3 | Medium         | Disruption or compromise could limited operational or financial impact
+| Tier 4 | Low            | Disruption or compromise would have minimal business impact
+
+Individual supplier classifications will be determined through subsequent third-party risk assessments.
+
+<h3>🔍 Supplier Risk Assessment Criteria</h3>
+Supplier risk assessments consider the following factors:
+
+* Operational dependency
+* Access to corporate and operational systems
+* Access to sensitive and personal information
+* Information security maturing
+* Regulatory and contractual compliance
+* Financial and operational stability
+* Business continuity capabilities
+* Incident response capabilities
+* Subcontractor dependencies
+* Potential impact of service disruption
+
+<h3>🔄 Supplier Lifecycle Management</h3>
+
+| Stage                 | Description                                                                        |
+|-----------------------|------------------------------------------------------------------------------------|
+| Supplier Selection    | Identification and evaluation of potential suppliers                               |
+| Due Diligence         | Assessment of operational, financial and security risks                            |
+| Contracting           | Establishment of contractual and security requirements                             |
+| Onboarding            | Provisioning of authorised access and integration of services                      |
+| Continuous Monitoring | Monitoring of suppliers performance, compliance and security risks                 |
+| Periodic Review       | Reassessment of access, termination of services and secure handling of information |
+
+<h3>📄 Contractual Security Requirements</h3>
+Depending on the supplier's services and risk classification, contratual agreements may include the following requirements:
+
+* Confidentiality and non-disclosure obligations.
+* Data protection and privacy requirements.
+* Information security requirements.
+* Security incident notification procedures.
+* Service Level Agreements (SLAs).
+* Right to audit.
+* Business continuity and disaster recovery requirements.
+* Subcontractor management requirements.
+* Data retention and secure disposal requirements.
+* Access revocation upon contract termination.
+
+<h3>🛡️ Third-Party Security Requirements</h3>
+Aurelia Group established minimum security requirements for external suppliers with access to corporate information, infrastructure or operational systems.
+
+These requirements include:
+* Authorised and restricted system access.
+* Multi-Factor Authentication (MFA), where applicable.
+* Least privilege access.
+* Secure remote connectivity.
+* Encryption of sensitive information.
+* Monitoring of third-party access and activities.
+* Vulnerability management.
+* Security incident reporting.
+* Compliance with applicable regulatory requirements.
+
+<h3>👤 Roles & Responsibilities</h3>
+
+| Department                       | Responsibility                                                        |
+|----------------------------------|-----------------------------------------------------------------------|
+| Procurement                      | Supplier selection and commercial relationship management             |
+| GRC Team                         | Third-Party security risk assessment and compliance monitoring        |
+| Legal Department                 | Contractual and regulatory requirements                               |
+| IT Department                    | Technical integration and access management                           |
+| Security Operations Centre (SOC) | Monitoring and investigation of third-party security events           |
+| Business Owners                  | Supplier performance and operational dependency management            |
+| Data Protection Officer (DPO)    | Advice and monitoring regarding personal data protection requirements |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
